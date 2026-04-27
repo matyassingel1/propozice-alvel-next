@@ -1,0 +1,2 @@
+:HL["/propozice-alvel-next/_next/static/chunks/12f0er8uq27k7.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"o-nas","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"w0fo09rIye_IoqAzJdwMN"}
